@@ -6,6 +6,7 @@ export default function TextForm(props) {
         const nextText = text.toUpperCase();
         console.log("UpperCase button was clicked");
         setText(nextText);
+        props.showAlert("Text has been converted to Uppercase", "success");
     }
 
     const handleOnChange = (event)=>{
@@ -17,6 +18,7 @@ export default function TextForm(props) {
         console.log( "down handle is clicked" );
         const nextText = text.toLowerCase();
         setText( nextText );
+        props.showAlert("Text has been converted to Lowercase", "success");
     }
 
     const handleCpyClick = ()=>{
@@ -24,11 +26,13 @@ export default function TextForm(props) {
         .then(() => {
             alert("Text is copied" + text)
         })
+        props.showAlert("Text has been copied", "success");
     }
 
     const handleRmvClick = () =>{
         const newText = text.replace(/\s+/g, ' ').trim()
         setText( newText )
+        props.showAlert("Extra space has been removed", "success");
     }
       
  
