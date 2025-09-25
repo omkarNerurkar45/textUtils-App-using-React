@@ -28,6 +28,11 @@ export default function Navbar(props) {
   <input className="form-check-input mx-1" onClick={props.togglePlay} type="checkbox" role="switch" id="switchCheckDefault" />
   <label className="form-check-label" htmlFor="switchCheckDefault">Dark mode</label>
   </div>
+
+  <div className={`form-check form-switch text-${props.mode === 'light'? '#f94365': 'light'}`}>
+  <input className="form-check-input mx-1" onClick={props.togglePlayRed} type="checkbox" value="" id="checkNativeSwitch" switch />
+  <label className="form-check-label" htmlFor="checkNativeSwitch">Red Color Mode</label>
+</div>
 </div>
 </nav>
   )
