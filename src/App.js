@@ -4,7 +4,7 @@ import Navbar from './protoTYpes/Navbar';
 import TextForm from './protoTYpes/TextForm';
 import Alerts from './protoTYpes/Alerts';
 import About from './protoTYpes/About';
-
+import { BrowserRouter, Routes, Route, Link } from 'react-router-dom';
 
 
 function App() {
@@ -45,12 +45,16 @@ function App() {
 
   return (
     <>
+    <BrowserRouter>
     <Navbar title="TextUtils" home="Home" mode={mode} togglePlay={togglePlay} togglePlayRed={togglePlayRed} />
     <Alerts alert= {alert} />
     <div className="container">
-      <TextForm showAlert={showAlert} mode={mode}/>
-     <About/>
+     <Routes>
+        <Route exact path="/about" element={<About />} />
+        <Route exact path="/" element={<TextForm showAlert={showAlert} mode={mode}/> } />
+      </Routes>
     </div>
+    </BrowserRouter>
     </>
   );
 }

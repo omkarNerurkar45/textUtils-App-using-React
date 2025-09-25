@@ -5,7 +5,7 @@ export default function About(props) {
   return (
     <div>
       <div className={`accordion accordion-flush bg-${props.mode}`} id="accordionFlushExample" >
-  <div className="accordion-item" >
+      <div className={`accordion-item bg-${props.mode}`} >
     <h2 className="accordion-header" >
       <button className="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#flush-collapseOne" aria-expanded="false"  aria-controls="flush-collapseOne">
         Accordion Item #1
@@ -15,7 +15,7 @@ export default function About(props) {
       <div className="accordion-body">Placeholder content for this accordion, which is intended to demonstrate the <code>.accordion-flush</code> class. This is the first item’s accordion body.</div>
     </div>
   </div>
-  <div className="accordion-item" >
+  <div className={`accordion-item bg-${props.mode}`} >
     <h2 className="accordion-header">
       <button className="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#flush-collapseTwo"  aria-expanded="false" aria-controls="flush-collapseTwo">
         Accordion Item #2
